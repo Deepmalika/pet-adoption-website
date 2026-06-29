@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Pawsome Adoptions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">🐾 <span>Pawsome</span> Adoptions</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </label>
+    <ul class="nav-links">
+      <li><a href="index.html">🏠 Home</a></li>
+      <li><a href="about.html">💛 About Us</a></li>
+      <li><a href="pets.html">🐶 Pets</a></li>
+      <li><a href="process.html">📋 Adopt</a></li>
+      <li><a href="contact.html" class="active">📍 Contact</a></li>
+      <li><a href="application.html" class="nav-adopt">❤️ Apply Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ── PAGE HERO ── -->
+<section class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a> › Contact Us</div>
+    <h1>Get in Touch 📍</h1>
+    <p>Whether you have a question, want to volunteer, or just need some pet advice — we'd love to hear from you!</p>
+  </div>
+</section>
+
+<!-- ── CONTACT MAIN ── -->
+<section class="section">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- Info Cards -->
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-card-icon coral">📍</div>
+          <div>
+            <h4>Our Location</h4>
+            <p>12, Shelter Lane, Near Turner Road<br>Bandra West, Mumbai – 400050<br>Maharashtra, India</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon mint">📞</div>
+          <div>
+            <h4>Phone & WhatsApp</h4>
+            <p><a href="tel:+912266778899">+91 22 6677 8899</a><br><a href="tel:+919876543210">+91 98765 43210</a> (WhatsApp)</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon sky">📧</div>
+          <div>
+            <h4>Email Us</h4>
+            <p><a href="mailto:hello@pawsomeadoptions.in">hello@pawsomeadoptions.in</a><br><a href="mailto:adopt@pawsomeadoptions.in">adopt@pawsomeadoptions.in</a></p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon yellow">🕐</div>
+          <div>
+            <h4>Shelter Hours</h4>
+            <p>Monday – Saturday: 9 AM – 6 PM<br>Sunday: 10 AM – 4 PM<br>Public Holidays: Closed</p>
+          </div>
+        </div>
+        <!-- Map placeholder -->
+        <div style="background:linear-gradient(135deg,#e8f5ff,#d6f5d9);border-radius:var(--radius);padding:24px;text-align:center;border:2px dashed #b0d4c4">
+          <div style="font-size:3rem;margin-bottom:10px">🗺️</div>
+          <p style="font-weight:700;color:var(--charcoal)">Bandra West, Mumbai</p>
+          <p style="font-size:0.85rem;color:var(--gray)">Near Turner Road, 5 mins from Bandra Station</p>
+          <a href="https://maps.google.com" target="_blank" class="btn btn-secondary" style="margin-top:14px;font-size:0.85rem;padding:8px 18px">📍 Open in Maps</a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div>
+        <div class="form-wrapper">
+          <div class="form-title">Send Us a Message 💬</div>
+          <div class="form-subtitle">We reply to all messages within one business day.</div>
+          <form action="#" method="post">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="c-name">Full Name <span class="req">*</span></label>
+                <input type="text" id="c-name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="c-email">Email Address <span class="req">*</span></label>
+                <input type="email" id="c-email" name="email" placeholder="your@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="c-phone">Phone Number</label>
+                <input type="tel" id="c-phone" name="phone" placeholder="+91 98765 00000" />
+              </div>
+              <div class="form-group">
+                <label for="c-subject">Subject <span class="req">*</span></label>
+                <select id="c-subject" name="subject" required>
+                  <option value="">Select a topic…</option>
+                  <option>Adoption Inquiry</option>
+                  <option>Surrender / Rehoming</option>
+                  <option>Volunteer Interest</option>
+                  <option>Donation / Sponsorship</option>
+                  <option>Lost & Found Pet</option>
+                  <option>General Question</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="c-message">Your Message <span class="req">*</span></label>
+                <textarea id="c-message" name="message" placeholder="Tell us how we can help…" rows="5" required></textarea>
+              </div>
+              <div class="form-group full">
+                <label class="checkbox-group">
+                  <input type="checkbox" name="newsletter" />
+                  Subscribe to our newsletter for adoption updates and shelter news
+                </label>
+              </div>
+              <div class="form-submit">
+                <button type="submit" class="btn btn-primary">📨 Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── VOLUNTEER FORM ── -->
+<section class="section section-alt" id="volunteer">
+  <div class="container text-center">
+    <p class="hero-eyebrow" style="display:inline-flex;margin-bottom:14px">🙌 Get Involved</p>
+    <h2 class="section-heading">Volunteer with Pawsome</h2>
+    <p class="section-sub">We couldn't do what we do without our amazing volunteers. Join our team and make a difference every week!</p>
+
+    <div class="requirements-grid" style="margin-bottom:48px">
+      <div class="req-card">
+        <div class="req-icon">🐕</div>
+        <div><h4>Dog Walker</h4><p>Walk, exercise, and socialize our dogs. Available slots every morning and evening.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="req-icon">🐱</div>
+        <div><h4>Cat Companion</h4><p>Spend time socializing shy or anxious cats to help them become adoption-ready.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="req-icon">📣</div>
+        <div><h4>Event Helper</h4><p>Help us run adoption drives, fundraisers, and community awareness campaigns.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="req-icon">🏠</div>
+        <div><h4>Foster Parent</h4><p>Temporarily foster a pet in your home while they await their forever family.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="req-icon">📸</div>
+        <div><h4>Photographer / Creator</h4><p>Help us capture adorable pet photos and videos for our social media channels.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="req-icon">🚗</div>
+        <div><h4>Transport Volunteer</h4><p>Help transport animals to vet appointments or adoption events around Mumbai.</p></div>
+      </div>
+    </div>
+
+    <div class="form-wrapper">
+      <div class="form-title">Volunteer Application 🙌</div>
+      <div class="form-subtitle">Fill out the form and we'll get in touch within 48 hours!</div>
+      <form action="#" method="post">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="v-name">Full Name <span class="req">*</span></label>
+            <input type="text" id="v-name" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="v-email">Email <span class="req">*</span></label>
+            <input type="email" id="v-email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="v-phone">Phone <span class="req">*</span></label>
+            <input type="tel" id="v-phone" name="phone" placeholder="+91 98765 00000" required />
+          </div>
+          <div class="form-group">
+            <label for="v-age">Age</label>
+            <input type="number" id="v-age" name="age" placeholder="Your age" min="18" max="99" />
+          </div>
+          <div class="form-group">
+            <label for="v-area">Area / Locality</label>
+            <input type="text" id="v-area" name="area" placeholder="e.g. Bandra, Andheri…" />
+          </div>
+          <div class="form-group">
+            <label for="v-availability">Availability <span class="req">*</span></label>
+            <select id="v-availability" name="availability" required>
+              <option value="">Select…</option>
+              <option>Weekday mornings</option>
+              <option>Weekday evenings</option>
+              <option>Weekends only</option>
+              <option>Flexible / Any time</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="v-role">Volunteer Role Interest <span class="req">*</span></label>
+            <select id="v-role" name="role" required>
+              <option value="">Select a role…</option>
+              <option>Dog Walker</option>
+              <option>Cat Companion</option>
+              <option>Event Helper</option>
+              <option>Foster Parent</option>
+              <option>Photographer / Creator</option>
+              <option>Transport Volunteer</option>
+              <option>Multiple / Any Role</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="v-experience">Tell us about yourself &amp; any pet experience</label>
+            <textarea id="v-experience" name="experience" rows="4" placeholder="Have you owned pets before? Any relevant skills? Why do you want to volunteer?"></textarea>
+          </div>
+          <div class="form-group full">
+            <label class="checkbox-group">
+              <input type="checkbox" name="agree" required />
+              I understand this is a voluntary role and I commit to attending at least once a week <span class="req">*</span>
+            </label>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn btn-mint">🙌 Submit Volunteer Application</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">🐾 Pawsome Adoptions</a>
+        <p>We believe every pet deserves a loving home. Since 2012, we've helped over 2,400 animals find their forever families in Mumbai and beyond.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">📘</a><a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">🐦</a><a href="#" class="social-btn">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Quick Links</h5><ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="about.html">💛 About Us</a></li>
+        <li><a href="pets.html">🐶 All Pets</a></li>
+        <li><a href="process.html">📋 Adopt</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Our Pets</h5><ul>
+        <li><a href="pets.html">🐶 Dogs</a></li>
+        <li><a href="pets.html">🐱 Cats</a></li>
+        <li><a href="pets.html">🐇 Rabbits</a></li>
+        <li><a href="pets.html">🐦 Birds</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Help & Info</h5><ul>
+        <li><a href="application.html">❤️ Apply Now</a></li>
+        <li><a href="contact.html">📍 Contact Us</a></li>
+        <li><a href="contact.html#volunteer">🙌 Volunteer</a></li>
+        <li><a href="process.html">❓ FAQs</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Pawsome Adoptions. Made with ❤️ for animals.</span>
+      <div class="paw-row">🐾🐾🐾🐾🐾</div>
+      <span><a href="#">Privacy Policy</a> · <a href="#">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

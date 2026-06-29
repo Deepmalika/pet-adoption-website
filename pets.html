@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pets Available — Pawsome Adoptions</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Filter tabs as CSS-only radio */
+    .filter-radio { display: none; }
+    .pets-section { display: block; }
+  </style>
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">🐾 <span>Pawsome</span> Adoptions</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </label>
+    <ul class="nav-links">
+      <li><a href="index.html">🏠 Home</a></li>
+      <li><a href="about.html">💛 About Us</a></li>
+      <li><a href="pets.html" class="active">🐶 Pets</a></li>
+      <li><a href="process.html">📋 Adopt</a></li>
+      <li><a href="contact.html">📍 Contact</a></li>
+      <li><a href="application.html" class="nav-adopt">❤️ Apply Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ── PAGE HERO ── -->
+<section class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a> › Pets Available</div>
+    <h1>Find Your Forever Friend 🐾</h1>
+    <p>Browse our 200+ adorable animals looking for loving homes. Each one has been health-checked, vaccinated, and ready to meet you!</p>
+  </div>
+</section>
+
+<!-- ── PET GALLERY ── -->
+<section class="section">
+  <div class="container">
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <a href="#all" class="filter-btn active-filter">🐾 All Pets</a>
+      <a href="#dogs" class="filter-btn">🐶 Dogs</a>
+      <a href="#cats" class="filter-btn">🐱 Cats</a>
+      <a href="#rabbits" class="filter-btn">🐇 Rabbits</a>
+      <a href="#birds" class="filter-btn">🐦 Birds</a>
+      <a href="#urgent" class="filter-btn">🚨 Urgent</a>
+    </div>
+
+    <!-- Dogs -->
+    <h3 style="font-family:var(--ff-display);font-size:1.6rem;margin-bottom:24px">🐶 Dogs <span class="tag tag-coral" style="font-size:.75rem;vertical-align:middle">72 Available</span></h3>
+    <div class="pets-grid" style="margin-bottom:56px">
+
+      <div class="pet-card">
+        <div class="pet-card-img">
+          <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500&h=440&fit=crop" alt="Buddy" />
+          <span class="pet-badge">Available</span><div class="pet-fav">🤍</div>
+        </div>
+        <div class="pet-card-body">
+          <div class="pet-name">Buddy</div>
+          <div class="pet-breed">Golden Retriever • 2 yrs • Male</div>
+          <div class="pet-meta">
+            <span class="pet-meta-item">📏 Large</span>
+            <span class="pet-meta-item">💉 Vaccinated</span>
+            <span class="pet-meta-item">✂️ Neutered</span>
+          </div>
+          <p class="pet-desc">A gentle soul who loves fetch and family cuddles. Good with kids and other pets.</p>
+          <div class="pet-card-footer">
+            <a href="application.html" class="btn btn-primary">❤️ Adopt</a>
+            <a href="application.html" class="btn btn-secondary">Info</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pet-card">
+        <div class="pet-card-img">
+          <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=500&h=440&fit=crop" alt="Max" />
+          <span class="pet-badge urgent">Urgent</span><div class="pet-fav">🤍</div>
+        </div>
+        <div class="pet-card-body">
+          <div class="pet-name">Max</div>
+          <div class="pet-breed">Beagle Mix • 1 yr • Male</div>
+          <div class="pet-meta">
+            <span class="pet-meta-item">📏 Medium</span>
+            <span class="pet-meta-item">💉 Vaccinated</span>
+            <span class="pet-meta-item">✂️ Neutered</span>
+          </div>
+          <p class="pet-desc">Energetic explorer who loves sniff walks and making everyone his best friend.</p>
+          <div class="pet-card-footer">
+            <a href="application.html" class="btn btn-primary">❤️ Adopt</a>
+            <a href="application.html" class="btn btn-secondary">Info</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pet-card">
+        <div class="pet-card-img">
+          <img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?w=500&h=440&fit=crop" alt="Daisy" />
+          <span class="pet-badge">Available</span><div class="pet-fav">🤍</div>
+        </div>
+        <div class="pet-card-body">
+          <div class="pet-name">Daisy</div>
+          <div class="pet-breed">Labrador • 3 yrs • Female</div>
+          <div class="pet-meta">
+            <span class="pet-meta-item">📏 Large</span>
+            <span class="pet-meta-item">💉 Vaccinated</span>
+            <span class="pet-meta-item">✂️ Spayed</span>
+          </div>
+          <p class="pet-desc">Sweet, calm girl who loves swimming, cuddles, and long naps in the sun.</p>
+          <div class="pet-card-footer">
+            <a href="application.html" class="btn btn-primary">❤️ Adopt</a>
+            <a href="application.html" class="btn btn-secondary">Info</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pet-card">
+        <div class="pet-card-img">
+          <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=500&h=440&fit=crop" alt="Bruno" />
+          <span class="pet-badge urgent">Urgent</span><div class="pet-fav">🤍</div>
+        </div>
+        <div class="pet-card-body">
+          <div class="pet-name">Bruno</div>
+          <div class="pet-breed">German Shepherd • 4 yrs • Male</div>
+          <div class="pet-meta">
+            <span class="pet-meta-item">📏 Large</span>
+            <span class="pet-meta-item">💉 Vaccinated</span>
+            <span class="pet-meta-item">✂️ Neutered</span>
+          </div>
+          <p class="pet-desc">Loyal, intelligent, and protective. Trained dog who needs an experienced, active owner.</p>
+          <div class="pet-card-footer">
+            <a href="application.html" class="btn btn-primary">❤️ Adopt</a>
+            <a href="application.html" class="btn btn-secondary">Info</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Cats -->
+    <h3 style="font-family:var(--ff-display);font-size:1.6rem;margin-bottom:24px">🐱 Cats <span class="tag tag-sky" style="font-size:.75rem;vertical-align:middle">58 Available</span></h3>
+    <div class="pets-grid" style="margin-bottom:56px">
+
+      <div class="pet-card">
+        <div class="pet-card-img">
+          <img src="https://images.unsplash.com/photo-1533743983669-94fa5c4338ec?w=500&h=440&fit=crop" alt="Luna" />
+          <span class="pet-badge urgent">Urgent</span><div class="pet-fav">🤍</div>
+        </div>
+        <div class="pet-card-body">
+          <div class="pet-name">Luna</div>
+          <div class="pet-breed">Domestic Shorthair • 3 yrs • Female</div>
+          <div class="pet-meta">
+            <span class="pet-meta-item">📏 Small</span>
+            <span class="pet-meta-item">💉 Vaccinated</span>
+            <span class="pet-meta-item">✂️ Spayed</span>
+          </div>
+          <p class="pet-desc">Gentle and quiet. Loves sunbeams, slow mornings, and gently headbutting your hand.</p>
+          <div class="pet-card-footer">
+            <a href="application.html" class="btn btn-primary">❤️ Adopt</a>
+            <a href="application.html" class="btn btn-secondary">Info</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pet-card">
+        <div class="pet-card-img">
+          <img src="https://images.unsplash.com/photo-1513245543132-31f507417b26?w=500&h=440&fit=crop" alt="Whiskers" />
+          <span class="pet-badge">Available</span><div class="pet-fav">🤍</div>
+        </div>
+        <div class="pet-card-body">
+          <div class="pet-name">Whiskers</div>
+          <div class="pet-breed">Persian Mix • 5 yrs • Male</div>
+          <div class="pet-meta">
+            <span class="pet-meta-item">📏 Medium</span>
+            <span class="pet-meta-item">💉 Vaccinated</span>
+            <span class="pet-meta-item">✂️ Neutered</span>
+          </div>
+          <p class="pet-desc">Fluffy royalty with a serious purr. Prefers a calm household and daily brushing sessions.</p>
+          <div class="pet-card-footer">
+            <a href="application.html" class="btn btn-primary">❤️ Adopt</a>
+            <a href="application.html" class="btn btn-secondary">Info</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pet-card">
+        <div class="pet-card-img">
+          <img src="https://images.unsplash.com/photo-1595433707802-6b2626ef1c91?w=500&h=440&fit=crop" alt="Cleo" />
+          <span class="pet-badge">Available</span><div class="pet-fav">🤍</div>
+        </div>
+        <div class="pet-card-body">
+          <div class="pet-name">Cleo</div>
+          <div class="pet-breed">Siamese • 2 yrs • Female</div>
+          <div class="pet-meta">
+            <span class="pet-meta-item">📏 Small</span>
+            <span class="pet-meta-item">💉 Vaccinated</span>
+            <span class="pet-meta-item">✂️ Spayed</span>
+          </div>
+          <p class="pet-desc">Chatty, curious Siamese with bright blue eyes. Will follow you everywhere and narrate your life.</p>
+          <div class="pet-card-footer">
+            <a href="application.html" class="btn btn-primary">❤️ Adopt</a>
+            <a href="application.html" class="btn btn-secondary">Info</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pet-card">
+        <div class="pet-card-img">
+          <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=500&h=440&fit=crop" alt="Shadow" />
+          <span class="pet-badge urgent">Urgent</span><div class="pet-fav">🤍</div>
+        </div>
+        <div class="pet-card-body">
+          <div class="pet-name">Shadow</div>
+          <div class="pet-breed">Black Cat • 7 yrs • Male</div>
+          <div class="pet-meta">
+            <span class="pet-meta-item">📏 Medium</span>
+            <span class="pet-meta-item">💉 Vaccinated</span>
+            <span class="pet-meta-item">✂️ Neutered</span>
+          </div>
+          <p class="pet-desc">Senior sweetie who just wants a cozy lap and a sunny window. Extremely affectionate and calm.</p>
+          <div class="pet-card-footer">
+            <a href="application.html" class="btn btn-primary">❤️ Adopt</a>
+            <a href="application.html" class="btn btn-secondary">Info</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Rabbits & Others -->
+    <h3 style="font-family:var(--ff-display);font-size:1.6rem;margin-bottom:24px">🐇 Rabbits & Small Pets <span class="tag tag-mint" style="font-size:.75rem;vertical-align:middle">40 Available</span></h3>
+    <div class="pets-grid">
+
+      <div class="pet-card">
+        <div class="pet-card-img">
+          <img src="https://images.unsplash.com/photo-1520315342629-6ea920342047?w=500&h=440&fit=crop" alt="Fluffy" />
+          <span class="pet-badge">Available</span><div class="pet-fav">🤍</div>
+        </div>
+        <div class="pet-card-body">
+          <div class="pet-name">Fluffy</div>
+          <div class="pet-breed">Holland Lop • 1 yr • Female</div>
+          <div class="pet-meta">
+            <span class="pet-meta-item">📏 Tiny</span>
+            <span class="pet-meta-item">💉 Vaccinated</span>
+          </div>
+          <p class="pet-desc">Soft as a cloud with floppy ears. Loves fresh greens, binky hops, and gentle petting.</p>
+          <div class="pet-card-footer">
+            <a href="application.html" class="btn btn-primary">❤️ Adopt</a>
+            <a href="application.html" class="btn btn-secondary">Info</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pet-card">
+        <div class="pet-card-img">
+          <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=500&h=440&fit=crop" alt="Carrot" />
+          <span class="pet-badge">Available</span><div class="pet-fav">🤍</div>
+        </div>
+        <div class="pet-card-body">
+          <div class="pet-name">Carrot</div>
+          <div class="pet-breed">Rex Rabbit • 2 yrs • Male</div>
+          <div class="pet-meta">
+            <span class="pet-meta-item">📏 Small</span>
+            <span class="pet-meta-item">💉 Vaccinated</span>
+          </div>
+          <p class="pet-desc">Named after his favourite snack! Velvet-soft fur and the friendliest bunny you'll ever meet.</p>
+          <div class="pet-card-footer">
+            <a href="application.html" class="btn btn-primary">❤️ Adopt</a>
+            <a href="application.html" class="btn btn-secondary">Info</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pet-card">
+        <div class="pet-card-img">
+          <img src="https://images.unsplash.com/photo-1452570053594-1b985d6ea890?w=500&h=440&fit=crop" alt="Tweety" />
+          <span class="pet-badge">Available</span><div class="pet-fav">🤍</div>
+        </div>
+        <div class="pet-card-body">
+          <div class="pet-name">Tweety</div>
+          <div class="pet-breed">Cockatiel • 3 yrs • Male</div>
+          <div class="pet-meta">
+            <span class="pet-meta-item">📏 Tiny</span>
+            <span class="pet-meta-item">💉 Health Checked</span>
+          </div>
+          <p class="pet-desc">Whistles cheerful tunes all morning. Loves head scratches and showing off his crest!</p>
+          <div class="pet-card-footer">
+            <a href="application.html" class="btn btn-primary">❤️ Adopt</a>
+            <a href="application.html" class="btn btn-secondary">Info</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pet-card">
+        <div class="pet-card-img">
+          <img src="https://images.unsplash.com/photo-1548681528-6a5c45b66b42?w=500&h=440&fit=crop" alt="Noodles" />
+          <span class="pet-badge urgent">Urgent</span><div class="pet-fav">🤍</div>
+        </div>
+        <div class="pet-card-body">
+          <div class="pet-name">Noodles</div>
+          <div class="pet-breed">Indie Pup • 6 mos • Female</div>
+          <div class="pet-meta">
+            <span class="pet-meta-item">📏 Small</span>
+            <span class="pet-meta-item">💉 Vaccinated</span>
+          </div>
+          <p class="pet-desc">Street-rescued pup who's blossomed into the goofiest, most lovable little goober.</p>
+          <div class="pet-card-footer">
+            <a href="application.html" class="btn btn-primary">❤️ Adopt</a>
+            <a href="application.html" class="btn btn-secondary">Info</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center" style="margin-top:48px">
+      <div class="highlight-box" style="max-width:600px;margin:0 auto 32px">
+        <h3>Can't find your perfect match? 🔍</h3>
+        <p>We get new pets every week! Fill out our adoption interest form and we'll notify you when a pet matching your preferences arrives.</p>
+      </div>
+      <a href="application.html" class="btn btn-primary">❤️ Submit Adoption Application</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">🐾 Pawsome Adoptions</a>
+        <p>We believe every pet deserves a loving home. Since 2012, we've helped over 2,400 animals find their forever families in Mumbai and beyond.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">📘</a><a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">🐦</a><a href="#" class="social-btn">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Quick Links</h5><ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="about.html">💛 About Us</a></li>
+        <li><a href="pets.html">🐶 All Pets</a></li>
+        <li><a href="process.html">📋 Adopt</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Our Pets</h5><ul>
+        <li><a href="pets.html">🐶 Dogs</a></li>
+        <li><a href="pets.html">🐱 Cats</a></li>
+        <li><a href="pets.html">🐇 Rabbits</a></li>
+        <li><a href="pets.html">🐦 Birds</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Help & Info</h5><ul>
+        <li><a href="application.html">❤️ Apply Now</a></li>
+        <li><a href="contact.html">📍 Contact Us</a></li>
+        <li><a href="contact.html#volunteer">🙌 Volunteer</a></li>
+        <li><a href="process.html">❓ FAQs</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Pawsome Adoptions. Made with ❤️ for animals.</span>
+      <div class="paw-row">🐾🐾🐾🐾🐾</div>
+      <span><a href="#">Privacy Policy</a> · <a href="#">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

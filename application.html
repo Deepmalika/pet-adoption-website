@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adoption Application — Pawsome Adoptions</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .progress-bar {
+      display: flex;
+      gap: 0;
+      margin-bottom: 36px;
+      border-radius: 50px;
+      overflow: hidden;
+      background: #e8e0d8;
+    }
+    .progress-step {
+      flex: 1;
+      padding: 10px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.8rem;
+      color: var(--gray);
+      position: relative;
+    }
+    .progress-step.done { background: var(--mint); color: var(--white); }
+    .progress-step.current { background: var(--coral); color: var(--white); }
+  </style>
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">🐾 <span>Pawsome</span> Adoptions</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </label>
+    <ul class="nav-links">
+      <li><a href="index.html">🏠 Home</a></li>
+      <li><a href="about.html">💛 About Us</a></li>
+      <li><a href="pets.html">🐶 Pets</a></li>
+      <li><a href="process.html">📋 Adopt</a></li>
+      <li><a href="contact.html">📍 Contact</a></li>
+      <li><a href="application.html" class="nav-adopt active">❤️ Apply Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ── PAGE HERO ── -->
+<section class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a> › <a href="process.html">Adopt</a> › Application</div>
+    <h1>Adoption Application ❤️</h1>
+    <p>You're just a few steps away from meeting your new best friend. Complete this form and our team will be in touch within 24 hours!</p>
+  </div>
+</section>
+
+<!-- ── TIPS STRIP ── -->
+<div class="cta-strip">
+  <p>💡 Be honest — the more we know about your lifestyle, the better match we can find for you!</p>
+</div>
+
+<!-- ── FORM ── -->
+<section class="section">
+  <div class="container">
+
+    <!-- Progress indicator (visual, not functional) -->
+    <div class="progress-bar" style="max-width:600px;margin:0 auto 48px">
+      <div class="progress-step done">✓ Browse Pets</div>
+      <div class="progress-step current">📝 Application</div>
+      <div class="progress-step">🤝 Meet & Greet</div>
+      <div class="progress-step">🏠 Take Home!</div>
+    </div>
+
+    <div class="form-wrapper" style="max-width:820px">
+      <div class="form-title">🐾 Adoption Application Form</div>
+      <div class="form-subtitle">All fields marked with <span style="color:var(--coral)">*</span> are required. This form takes about 10–15 minutes to complete.</div>
+
+      <form action="#" method="post">
+        <div class="form-grid">
+
+          <!-- SECTION 1: Personal Info -->
+          <div class="form-section-title">👤 Section 1: Your Personal Information</div>
+          <hr class="form-divider" />
+
+          <div class="form-group">
+            <label for="a-firstname">First Name <span class="req">*</span></label>
+            <input type="text" id="a-firstname" name="firstname" placeholder="First name" required />
+          </div>
+          <div class="form-group">
+            <label for="a-lastname">Last Name <span class="req">*</span></label>
+            <input type="text" id="a-lastname" name="lastname" placeholder="Last name" required />
+          </div>
+          <div class="form-group">
+            <label for="a-email">Email Address <span class="req">*</span></label>
+            <input type="email" id="a-email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="a-phone">Phone / WhatsApp <span class="req">*</span></label>
+            <input type="tel" id="a-phone" name="phone" placeholder="+91 98765 00000" required />
+          </div>
+          <div class="form-group">
+            <label for="a-dob">Date of Birth <span class="req">*</span></label>
+            <input type="date" id="a-dob" name="dob" required />
+          </div>
+          <div class="form-group">
+            <label for="a-occupation">Occupation</label>
+            <input type="text" id="a-occupation" name="occupation" placeholder="e.g. Software Engineer" />
+          </div>
+          <div class="form-group full">
+            <label for="a-address">Home Address <span class="req">*</span></label>
+            <input type="text" id="a-address" name="address" placeholder="Street address, Area" required />
+          </div>
+          <div class="form-group">
+            <label for="a-city">City <span class="req">*</span></label>
+            <input type="text" id="a-city" name="city" placeholder="City" required />
+          </div>
+          <div class="form-group">
+            <label for="a-pincode">PIN Code</label>
+            <input type="text" id="a-pincode" name="pincode" placeholder="400001" maxlength="6" />
+          </div>
+
+          <!-- SECTION 2: Living Situation -->
+          <div class="form-section-title" style="margin-top:8px">🏠 Section 2: Your Living Situation</div>
+          <hr class="form-divider" />
+
+          <div class="form-group">
+            <label for="a-housing">Housing Type <span class="req">*</span></label>
+            <select id="a-housing" name="housing" required>
+              <option value="">Select…</option>
+              <option>Apartment / Flat</option>
+              <option>Independent House / Bungalow</option>
+              <option>Rented Apartment</option>
+              <option>Rented House</option>
+              <option>Living with Family / Parents</option>
+              <option>Hostel / PG</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="a-own-rent">Do you own or rent? <span class="req">*</span></label>
+            <select id="a-own-rent" name="own_rent" required>
+              <option value="">Select…</option>
+              <option>Own</option>
+              <option>Rent (landlord allows pets)</option>
+              <option>Rent (need to confirm)</option>
+              <option>Living with family</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="a-outdoor">Outdoor Space</label>
+            <select id="a-outdoor" name="outdoor">
+              <option value="">Select…</option>
+              <option>Large garden / yard</option>
+              <option>Small balcony / terrace</option>
+              <option>Shared building garden</option>
+              <option>No outdoor space</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="a-household">Household Members <span class="req">*</span></label>
+            <select id="a-household" name="household" required>
+              <option value="">Select…</option>
+              <option>I live alone</option>
+              <option>With partner / spouse</option>
+              <option>With roommates</option>
+              <option>Family (no children)</option>
+              <option>Family with children (under 5)</option>
+              <option>Family with children (5–12)</option>
+              <option>Family with teenagers (13+)</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="a-allergies">Does anyone in the household have pet allergies?</label>
+            <select id="a-allergies" name="allergies">
+              <option value="">Select…</option>
+              <option>No allergies</option>
+              <option>Yes, but mild — manageable</option>
+              <option>Yes, we're still considering this</option>
+              <option>Unsure — haven't been tested</option>
+            </select>
+          </div>
+
+          <!-- SECTION 3: Pet Preference -->
+          <div class="form-section-title" style="margin-top:8px">🐾 Section 3: Pet Preference</div>
+          <hr class="form-divider" />
+
+          <div class="form-group">
+            <label for="a-pet-type">Type of Pet <span class="req">*</span></label>
+            <select id="a-pet-type" name="pet_type" required>
+              <option value="">Select…</option>
+              <option>Dog</option>
+              <option>Cat</option>
+              <option>Rabbit</option>
+              <option>Bird</option>
+              <option>No preference</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="a-pet-age">Preferred Age</label>
+            <select id="a-pet-age" name="pet_age">
+              <option value="">Select…</option>
+              <option>Puppy / Kitten (under 1 yr)</option>
+              <option>Young adult (1–3 yrs)</option>
+              <option>Adult (3–7 yrs)</option>
+              <option>Senior (7+ yrs)</option>
+              <option>No preference</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="a-pet-size">Preferred Size</label>
+            <select id="a-pet-size" name="pet_size">
+              <option value="">Select…</option>
+              <option>Small (under 10 kg)</option>
+              <option>Medium (10–25 kg)</option>
+              <option>Large (25+ kg)</option>
+              <option>No preference</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="a-pet-gender">Preferred Gender</label>
+            <select id="a-pet-gender" name="pet_gender">
+              <option value="">Select…</option>
+              <option>Male</option>
+              <option>Female</option>
+              <option>No preference</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="a-specific">Specific Pet in Mind? (Name from our website)</label>
+            <input type="text" id="a-specific" name="specific_pet" placeholder="e.g. Buddy, Luna… or leave blank" />
+          </div>
+
+          <!-- SECTION 4: Experience -->
+          <div class="form-section-title" style="margin-top:8px">📚 Section 4: Your Experience with Pets</div>
+          <hr class="form-divider" />
+
+          <div class="form-group">
+            <label for="a-owned">Have you owned pets before? <span class="req">*</span></label>
+            <select id="a-owned" name="owned_before" required>
+              <option value="">Select…</option>
+              <option>Yes, currently have pets</option>
+              <option>Yes, in the past</option>
+              <option>No, this is my first pet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="a-current-pets">Current Pets at Home</label>
+            <input type="text" id="a-current-pets" name="current_pets" placeholder="e.g. 1 dog, 2 cats… or None" />
+          </div>
+          <div class="form-group">
+            <label for="a-vet">Do you have a vet?</label>
+            <select id="a-vet" name="has_vet">
+              <option value="">Select…</option>
+              <option>Yes, regular vet in Mumbai</option>
+              <option>Yes, but looking for a new one</option>
+              <option>Not yet, will find one</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="a-hours">Hours at home daily <span class="req">*</span></label>
+            <select id="a-hours" name="hours_home" required>
+              <option value="">Select…</option>
+              <option>Work from home (most of day)</option>
+              <option>Home most of the time</option>
+              <option>Away 4–6 hours daily</option>
+              <option>Away 6–8 hours daily</option>
+              <option>Away 8+ hours daily</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="a-reason">Why do you want to adopt? <span class="req">*</span></label>
+            <textarea id="a-reason" name="reason" rows="4" placeholder="Tell us a little about why you'd like to adopt and what kind of family your new pet would be joining…" required></textarea>
+          </div>
+          <div class="form-group full">
+            <label for="a-care">Who will care for the pet when you travel?</label>
+            <textarea id="a-care" name="care_plan" rows="3" placeholder="e.g. Family member, pet sitter, boarding facility…"></textarea>
+          </div>
+
+          <!-- SECTION 5: Agreement -->
+          <div class="form-section-title" style="margin-top:8px">✅ Section 5: Agreement & Declaration</div>
+          <hr class="form-divider" />
+
+          <div class="form-group full">
+            <label class="checkbox-group">
+              <input type="checkbox" name="agree1" required />
+              I confirm that all information provided is accurate and truthful <span class="req">*</span>
+            </label>
+          </div>
+          <div class="form-group full">
+            <label class="checkbox-group">
+              <input type="checkbox" name="agree2" required />
+              I agree to provide proper food, shelter, veterinary care, and love to my adopted pet <span class="req">*</span>
+            </label>
+          </div>
+          <div class="form-group full">
+            <label class="checkbox-group">
+              <input type="checkbox" name="agree3" required />
+              I understand that Pawsome Adoptions may conduct a home visit before finalising my adoption <span class="req">*</span>
+            </label>
+          </div>
+          <div class="form-group full">
+            <label class="checkbox-group">
+              <input type="checkbox" name="agree4" required />
+              I agree to contact Pawsome Adoptions if I am ever unable to keep the pet, rather than surrendering them elsewhere <span class="req">*</span>
+            </label>
+          </div>
+          <div class="form-group full">
+            <label class="checkbox-group">
+              <input type="checkbox" name="newsletter" />
+              Subscribe to our newsletter for tips, updates, and adoption stories
+            </label>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary" style="padding:16px 48px;font-size:1.1rem">❤️ Submit My Application</button>
+            <p style="margin-top:14px;font-size:0.85rem;color:var(--gray)">Our team will contact you within 24 hours to discuss next steps.</p>
+          </div>
+
+        </div>
+      </form>
+    </div>
+
+    <!-- What happens next -->
+    <div style="max-width:820px;margin:40px auto 0">
+      <div class="highlight-box">
+        <h3>🕐 What Happens After You Submit?</h3>
+        <p>Our adoption coordinator will review your application and call you within 24 hours. We'll discuss your preferences, answer any questions, and schedule a meet-and-greet at our shelter. We're excited to help you find your perfect match!</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">🐾 Pawsome Adoptions</a>
+        <p>We believe every pet deserves a loving home. Since 2012, we've helped over 2,400 animals find their forever families in Mumbai and beyond.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">📘</a><a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">🐦</a><a href="#" class="social-btn">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Quick Links</h5><ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="about.html">💛 About Us</a></li>
+        <li><a href="pets.html">🐶 All Pets</a></li>
+        <li><a href="process.html">📋 Adopt</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Our Pets</h5><ul>
+        <li><a href="pets.html">🐶 Dogs</a></li>
+        <li><a href="pets.html">🐱 Cats</a></li>
+        <li><a href="pets.html">🐇 Rabbits</a></li>
+        <li><a href="pets.html">🐦 Birds</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Help & Info</h5><ul>
+        <li><a href="application.html">❤️ Apply Now</a></li>
+        <li><a href="contact.html">📍 Contact Us</a></li>
+        <li><a href="contact.html#volunteer">🙌 Volunteer</a></li>
+        <li><a href="process.html">❓ FAQs</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Pawsome Adoptions. Made with ❤️ for animals.</span>
+      <div class="paw-row">🐾🐾🐾🐾🐾</div>
+      <span><a href="#">Privacy Policy</a> · <a href="#">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

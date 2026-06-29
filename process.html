@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adoption Process — Pawsome Adoptions</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* FAQ accordion using CSS only */
+    .faq-item { border-radius: var(--radius-sm); overflow: hidden; margin-bottom: 12px; }
+    .faq-toggle { display: none; }
+    .faq-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 24px;
+      background: var(--white);
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 1rem;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow);
+      transition: background .2s;
+    }
+    .faq-label:hover { background: #fff0f0; }
+    .faq-label::after { content: '＋'; font-size: 1.2rem; color: var(--coral); transition: transform .3s; }
+    .faq-toggle:checked ~ .faq-label { background: var(--coral); color: var(--white); border-radius: var(--radius-sm) var(--radius-sm) 0 0; }
+    .faq-toggle:checked ~ .faq-label::after { content: '－'; transform: rotate(180deg); }
+    .faq-body {
+      max-height: 0;
+      overflow: hidden;
+      background: var(--white);
+      padding: 0 24px;
+      border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+      font-size: 0.95rem;
+      color: var(--gray);
+      line-height: 1.7;
+      transition: max-height .35s ease, padding .3s;
+    }
+    .faq-toggle:checked ~ .faq-body { max-height: 300px; padding: 16px 24px; }
+
+    /* Fee table */
+    .fee-table { width: 100%; border-collapse: collapse; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+    .fee-table th {
+      background: var(--coral);
+      color: var(--white);
+      padding: 14px 20px;
+      text-align: left;
+      font-family: var(--ff-display);
+      font-size: 1rem;
+    }
+    .fee-table td { padding: 14px 20px; background: var(--white); font-size: 0.95rem; border-bottom: 1px solid #f0e8e0; }
+    .fee-table tr:last-child td { border-bottom: none; }
+    .fee-table tr:nth-child(even) td { background: var(--cream); }
+  </style>
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">🐾 <span>Pawsome</span> Adoptions</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </label>
+    <ul class="nav-links">
+      <li><a href="index.html">🏠 Home</a></li>
+      <li><a href="about.html">💛 About Us</a></li>
+      <li><a href="pets.html">🐶 Pets</a></li>
+      <li><a href="process.html" class="active">📋 Adopt</a></li>
+      <li><a href="contact.html">📍 Contact</a></li>
+      <li><a href="application.html" class="nav-adopt">❤️ Apply Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ── PAGE HERO ── -->
+<section class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a> › Adoption Process</div>
+    <h1>How to Adopt 📋</h1>
+    <p>Our adoption process is designed to be smooth, transparent, and joyful — finding the perfect match for both you and your new pet.</p>
+  </div>
+</section>
+
+<!-- ── 4 STEPS ── -->
+<section class="section">
+  <div class="container text-center">
+    <h2 class="section-heading">Four Simple Steps to Your New Best Friend</h2>
+    <p class="section-sub">From first glance to first night at home — here's exactly what to expect.</p>
+    <div class="process-steps">
+      <div class="step-card">
+        <div class="step-number">1</div>
+        <div class="step-icon">🔍</div>
+        <h3>Browse & Choose</h3>
+        <p>Visit our <a href="pets.html" style="color:var(--coral);font-weight:700">Pets page</a> or come in person to meet our animals. Our staff will help you find the ideal personality match for your lifestyle and home environment.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">2</div>
+        <div class="step-icon">📝</div>
+        <h3>Submit Application</h3>
+        <p>Fill out our <a href="application.html" style="color:var(--mint-d);font-weight:700">adoption application form</a>. This includes basic personal information, living situation, and your experience with pets. Takes 10 minutes!</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">3</div>
+        <div class="step-icon">🤝</div>
+        <h3>Meet & Match</h3>
+        <p>We'll review your application within 24 hours. Then schedule a supervised meet-and-greet at our shelter to see if you and your chosen pet are a perfect fit.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">4</div>
+        <div class="step-icon">🏠</div>
+        <h3>Take Them Home!</h3>
+        <p>Sign the adoption agreement, pay the fee, and welcome your new family member home! We'll send you home with a starter kit and our contact details for ongoing support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── REQUIREMENTS ── -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px">
+      <h2 class="section-heading">Adoption Requirements</h2>
+      <p class="section-sub">We want to ensure every adoption is a success. Here's what we look for:</p>
+    </div>
+    <div class="requirements-grid">
+      <div class="req-card">
+        <div class="req-icon">🪪</div>
+        <div><h4>Valid ID Proof</h4><p>A government-issued photo ID (Aadhar, Passport, or Driving Licence) to verify your identity and address.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="req-icon">🏠</div>
+        <div><h4>Stable Housing</h4><p>Proof that your living space allows pets. If renting, a written letter from your landlord confirming permission.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="req-icon">🔞</div>
+        <div><h4>18 Years or Older</h4><p>Adopters must be adults. Minors may be part of the family but an adult must take legal responsibility.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="req-icon">💰</div>
+        <div><h4>Financial Readiness</h4><p>We'll discuss the ongoing costs of pet ownership to ensure you're financially prepared for food, vets, and care.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="req-icon">⏰</div>
+        <div><h4>Time &amp; Commitment</h4><p>Pets need daily attention, exercise, and companionship. We want to ensure your schedule allows for quality time together.</p></div>
+      </div>
+      <div class="req-card">
+        <div class="req-icon">✅</div>
+        <div><h4>Home Visit (for dogs)</h4><p>For large dog adoptions, we conduct a brief home visit to ensure the environment is safe and suitable.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FEES ── -->
+<section class="section">
+  <div class="container">
+    <div class="about-grid" style="align-items:start">
+      <div>
+        <h2 class="section-heading" style="text-align:left">Adoption Fees</h2>
+        <p style="color:var(--gray);margin-bottom:28px">Our fees help cover veterinary care, food, shelter, and the ongoing rescue of more animals. Every rupee goes directly to our animals.</p>
+        <table class="fee-table">
+          <thead>
+            <tr><th>Animal Type</th><th>Fee (₹)</th><th>Includes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>🐶 Puppy (under 1 yr)</td><td>₹2,500</td><td>Vaccines, deworming, microchip</td></tr>
+            <tr><td>🐶 Adult Dog</td><td>₹1,500</td><td>Vaccines, neuter/spay, microchip</td></tr>
+            <tr><td>🐶 Senior Dog (7+ yrs)</td><td>₹500</td><td>Full health check, vaccines</td></tr>
+            <tr><td>🐱 Kitten (under 1 yr)</td><td>₹1,500</td><td>Vaccines, deworming, microchip</td></tr>
+            <tr><td>🐱 Adult Cat</td><td>₹1,000</td><td>Vaccines, spay/neuter, microchip</td></tr>
+            <tr><td>🐇 Rabbit / Small Pet</td><td>₹800</td><td>Health check, starter care guide</td></tr>
+            <tr><td>🐦 Birds</td><td>₹600</td><td>Health check, cage starter kit</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="highlight-box" style="margin-bottom:24px">
+          <h3>💸 Discounts Available</h3>
+          <p>50% discount for senior adopters (65+), verified NGO/rescue workers, and families adopting a bonded pair of animals.</p>
+        </div>
+        <div class="highlight-box" style="background:linear-gradient(135deg,#d6f5d9,#eaffec);border-left-color:var(--mint)">
+          <h3>🎁 What You Get</h3>
+          <p>Every adopted pet goes home with: a starter food bag, collar & ID tag, vet check report, care guide booklet, and free first follow-up consultation.</p>
+        </div>
+        <div style="margin-top:28px">
+          <a href="application.html" class="btn btn-primary" style="width:100%;text-align:center;display:block">❤️ Start Your Application</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQs ── -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:40px">
+      <h2 class="section-heading">Frequently Asked Questions ❓</h2>
+      <p class="section-sub">Everything you need to know about adopting from Pawsome.</p>
+    </div>
+    <div style="max-width:760px;margin:0 auto">
+
+      <div class="faq-item">
+        <input type="checkbox" id="faq1" class="faq-toggle" />
+        <label for="faq1" class="faq-label">How long does the adoption process take?</label>
+        <div class="faq-body">Most adoptions are completed within 3–5 days from application to going home. Simple applications with a clear match can sometimes be done in 24 hours. More complex situations (large dogs, bonded pairs) may take a week.</div>
+      </div>
+
+      <div class="faq-item">
+        <input type="checkbox" id="faq2" class="faq-toggle" />
+        <label for="faq2" class="faq-label">Can I return a pet if it doesn't work out?</label>
+        <div class="faq-body">Yes. We have a 30-day adjustment period. If for any reason the adoption isn't working, please contact us immediately. We will never judge — our priority is the wellbeing of both you and the animal. We'll work with you to find a solution, including rehoming the pet if necessary.</div>
+      </div>
+
+      <div class="faq-item">
+        <input type="checkbox" id="faq3" class="faq-toggle" />
+        <label for="faq3" class="faq-label">Are all pets vaccinated and vet-checked?</label>
+        <div class="faq-body">Absolutely. Every pet in our care receives a full health examination, core vaccines, deworming treatment, and is either spayed/neutered or scheduled for the procedure. You'll receive a full health report on adoption day.</div>
+      </div>
+
+      <div class="faq-item">
+        <input type="checkbox" id="faq4" class="faq-toggle" />
+        <label for="faq4" class="faq-label">Can I adopt if I live in a flat or apartment?</label>
+        <div class="faq-body">Yes! Many of our cats and small dogs are perfect for apartment living. We'll help match you with a pet whose energy level and space requirements suit your home. We do ask that you have landlord permission if you're renting.</div>
+      </div>
+
+      <div class="faq-item">
+        <input type="checkbox" id="faq5" class="faq-toggle" />
+        <label for="faq5" class="faq-label">What if I already have pets at home?</label>
+        <div class="faq-body">We'll discuss your existing pets during the application review. We conduct a supervised introduction to ensure compatibility before finalising the adoption. We want harmony in your home!</div>
+      </div>
+
+      <div class="faq-item">
+        <input type="checkbox" id="faq6" class="faq-toggle" />
+        <label for="faq6" class="faq-label">Do you offer post-adoption support?</label>
+        <div class="faq-body">Yes — forever! Our team is reachable by phone, WhatsApp, and email for any questions about behaviour, health, training, or general pet care. We also run monthly free workshops for adopters on topics like basic training and nutrition.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── FINAL CTA ── -->
+<section class="section">
+  <div class="container text-center">
+    <h2 class="section-heading">Ready to Meet Your Match? 🐾</h2>
+    <p class="section-sub">Take the first step — browse our available pets or apply directly online.</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+      <a href="pets.html" class="btn btn-secondary">🐶 Browse Pets</a>
+      <a href="application.html" class="btn btn-primary">❤️ Apply to Adopt</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">🐾 Pawsome Adoptions</a>
+        <p>We believe every pet deserves a loving home. Since 2012, we've helped over 2,400 animals find their forever families in Mumbai and beyond.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">📘</a><a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">🐦</a><a href="#" class="social-btn">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Quick Links</h5><ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="about.html">💛 About Us</a></li>
+        <li><a href="pets.html">🐶 All Pets</a></li>
+        <li><a href="process.html">📋 Adopt</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Our Pets</h5><ul>
+        <li><a href="pets.html">🐶 Dogs</a></li>
+        <li><a href="pets.html">🐱 Cats</a></li>
+        <li><a href="pets.html">🐇 Rabbits</a></li>
+        <li><a href="pets.html">🐦 Birds</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Help & Info</h5><ul>
+        <li><a href="application.html">❤️ Apply Now</a></li>
+        <li><a href="contact.html">📍 Contact Us</a></li>
+        <li><a href="contact.html#volunteer">🙌 Volunteer</a></li>
+        <li><a href="process.html">❓ FAQs</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Pawsome Adoptions. Made with ❤️ for animals.</span>
+      <div class="paw-row">🐾🐾🐾🐾🐾</div>
+      <span><a href="#">Privacy Policy</a> · <a href="#">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
